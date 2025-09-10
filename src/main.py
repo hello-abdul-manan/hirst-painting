@@ -9,9 +9,9 @@ color_list = [(1, 10, 30), (122, 95, 41), (71, 31, 21), (238, 212, 72), (220, 81
 # Create brush object
 brush = t.Turtle()
 t.colormode(255)    # Change colormode to RGB
-t.hideturtle()
-t.penup()
-t.speed('fastest')
+brush.hideturtle()
+brush.penup()
+brush.speed('fastest')
 
 # Setup screen
 screen = t.Screen()
